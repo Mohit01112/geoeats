@@ -1,0 +1,9 @@
+pandas
+numpy
+geopandas
+shapely
+requests
+streamlit
+plotly
+xgboost
+scikit-learn
